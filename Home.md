@@ -2,18 +2,21 @@ The name of "Steatite" once was a french acronym for "Serveur de traitement, d'�
 
 Steatite is now an image processing service for qualitative analysis.
  
-== Functional features ==
+Functional features
+-------------------
 
 - The original filename is just an attribute of the uploaded picture.
 - Thumbnails and fragments can be efficiently got.
 
-== Technical features ==
+Technical features
+------------------
 
 - Compatible with Hypertopic v1 and v2 protocols.
 - Compatible with about [100](http://netpbm.sourceforge.net/doc/directory.html#converters) raster image formats.
 - Runs on GNU environments (Linux, Cygwin, MacPort...).
 
-== Credits ==
+Credits
+-------
 
 Project management: Aurélien Bénel.  
 
