@@ -25,4 +25,4 @@ Project management: Aurélien Bénel.
 - v3 (2002): Olivier Chadenat, Olivier Martin, Michel Nux
 - v4 (2003): Aurélien Bénel, Julien Gossa, Régine Tribollet
 - v5 (2005-2008): Sylvain Decout, Jamel Filali
-- v6 (2009-2011): Aurélien Bénel
+- v6 (2009-2012): Aurélien Bénel
