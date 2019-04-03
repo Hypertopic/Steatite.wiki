@@ -1,6 +1,3 @@
-Graphics programs in Steatite
-=============================
-
 Exiftool
 --------
 
