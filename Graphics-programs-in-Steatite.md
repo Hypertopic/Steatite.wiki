@@ -87,4 +87,4 @@ Netpbm
 
 -  Pnmtojpeg convert PNM image to a JFIF ("JPEG") image 
 
--  [Documentation] (http://netpbm.sourceforge.net/doc/pnmtojpeg.html)
+-  [Documentation](http://netpbm.sourceforge.net/doc/pnmtojpeg.html)
