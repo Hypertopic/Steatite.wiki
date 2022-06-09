@@ -30,3 +30,5 @@ In our project, the first type represents the original image of the picture. Ind
 Therefore, we chose the storage class **S3 Standard-IA** that corresponds to the frequency and importance of the object that we want to store.
 
 Concerning the second type, we chose the storage class **RRS** because it is for noncritical, frequently accessed data. If lost, we can regenerate them with lambda functions.
+
+_Source: https://docs.aws.amazon.com/AmazonS3/latest/userguide/storage-class-intro.html_
