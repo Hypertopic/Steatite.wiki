@@ -101,7 +101,7 @@ The price of the standard storage class is 0,024 $ Go/month whereas the price of
 
 There are the calculations that we did to evaluate the price of the S3 instance: 
 
-![image](https://user-images.githubusercontent.com/55798625/175088654-f7235a95-c48c-4ab5-9f46-b2b3cb871479.png)
+![image](https://user-images.githubusercontent.com/55798625/175291353-80e142c5-0ce4-45b9-b023-1a7c93b598e9.png)
 
 A critique that could be made is that if we only scanned the front of the drawing, the cost would be divided by 2 because we would consider 100 000 pictures instead of 200 000. Perhaps one could question the pertinence of scanning both sides: could the information put at the back of the drawing be put in the metadata of the picture instead?  
 
